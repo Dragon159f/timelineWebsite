@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Journey Together</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Our story</p>
+        <h1>The Tale of Us</h1>
+        <p>Memories, moments, and milestones together with my girlfriend.</p>
+      </div>
+      <div class="hero-actions">
+        <a href="#timeline" class="button">Open Journal</a>
+        <a href="lamkaitlyn_1560602195343094/message_1.html" class="button">Open Instagram Message</a>
+      </div>
+    </header>
+
+    <section id="timeline" class="timeline-section">
+      <div class="section-header">
+        <h2>Our timeline</h2>
+        <p>Most of everything that we did together, logged down on this website</p>
+      </div>
+      <div class="filters">
+        <div class="filter-group">
+          <label for="yearFilter">Filter by Year:</label>
+          <select id="yearFilter">
+            <option value="">All Years</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>Filter by Tags:</label>
+          <div id="tagFilters"></div>
+        </div>
+        <div class="filter-group">
+          <label for="sortFilter">Sort by Date:</label>
+          <select id="sortFilter">
+            <option value="oldest">Oldest to Newest</option>
+            <option value="newest">Newest to Oldest</option>
+          </select>
+        </div>
+      </div>
+      <div id="timelineList" class="timeline-list"></div>
+    </section>
+  </main>
+
+  <div id="imageModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <img id="modalImage" src="" alt="">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
